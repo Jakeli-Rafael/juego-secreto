@@ -152,8 +152,4 @@ function reiniciarJuego() {
 
 }
 
-
-
-asignarTextosElemento('h1', 'Juego del número secreto!');
-
-asignarTextosElemento('p', `Indica un número del 1 al ${numeroMaximo}`);
+condicionesIniciales();
